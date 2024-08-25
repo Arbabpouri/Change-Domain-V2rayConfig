@@ -1,8 +1,8 @@
 {
-    "ApiID": 12345678,
-    "ApiHash": "your_api_hash_here",
-    "Token": "123456:ABC-DEF1234ghIkl-zyx57W2v1u123ew11",
-    "AdminUsername": "Mr_NetWorkS",
+    "ApiID": 123,
+    "ApiHash": "123abc",
+    "Token": "",
+    "AdminUsername": "MohammadMahdiArbabpouri",
     "server_start_with": ["vmess://"],
     "hosts": [["b.rr.cxmgaming.click", "b.rr.host-web.click"], ["x.r.cxmgaming.click", "x.r.host-web.click"], ["a.s.cxmgaming.click", "a.s.host-web.click"], ["b.r.cxmgaming.click", "b.r.host-web.click"], ["c.z.cxmgaming.click", "c.z.host-web.click"], ["a.ms.cxmgaming.click", "a.ms.host-web.click"], ["r.d.cxmgaming.click", "r.d.host-web.click"], ["w.q.cxmgaming.click", "w.q.host-web.click"]]
 }
